@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device,initial-scale=1">
+    <title>List,table,hyperlink</title>
+
+
+<style>
+    html {
+        scroll-behavior: smooth;
+    }
+
+    h1 {
+        background-color: #C71585;
+        color: black;
+        text-align: center;
+        border: 2px dotted black;
+    }
+
+    h2 {
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-top: 10px;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    nav a:hover {
+        text-decoration-thickness: 3px;
+    }
+
+    figure {
+        float: left;
+        width: 300px;
+        margin: 0 15px 10px 0;
+    }
+
+    .image {
+        width: 100%;
+        height: 355px;
+        object-fit: cover;
+        display: block;
+        margin: 0;
+    }
+    figcaption {
+        text-align: left;
+        font-size: 14px;
+        font-style: italic;
+        padding-top: 5px;
+        text-align: center;
+    }
+
+    th,td {
+        border: 1px solid black;
+        padding: 20px;
+        text-align: center;
+    }
+
+    table {
+        margin: auto;
+        border-collapse: collapse;
+    }
+
+    footer {
+        background-color: pink;
+        text-align: center;
+    }
+
+
+</style>
+
+</head>
+
+<body>
+    <h1>Surprise Mache</h1>
+    <a class="skip-link" href="#about">
+        Skip to main content
+    </a>
+    <header>
+        <div class="container">
+            <h1>Product Management System</h1>
+            <nav aria-label="Main navigation">
+                <a href="#about">Homepage</a>
+                <a href="C:\Users\ADMIN\OneDrive\Desktop\IMD318 HTML\2product&prices.html">Product & Prices</a>
+                <a href="C:\Users\ADMIN\OneDrive\Desktop\IMD318 HTML\3stock-inventory-list.html">Stock Inventory List</a>
+                <a href="C:\Users\ADMIN\OneDrive\Desktop\IMD318 HTML\4stock-management.html">Stock Management</a>
+            </nav>
+        </div>
+    </header>
+</body>
+
+<body>
+<section id="about">
+    <h2>Stock Management</h2>
+
+    <table boarder="1">
+        <tr>
+            <th>No.</th>
+            <th>Unit/Packing</th>
+            <th>Estimated Unit Price</th>
+            <th>Stock Status</th>
+            <th>Availability</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Bucket Coklat Bouquet Flower</td>
+            <td>1 set</td>
+            <td>RM 80</td>
+            <td><select>
+                <option>Sufficient</option>
+                <option>Insufficient</option>
+                <option>None</option>
+            </select></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Bucket Coklat Bunga Convo</td>
+            <td>1 set</td>
+            <td>RM 142</td>
+            <td><select>
+                <option>Sufficient</option>
+                <option>Insufficient</option>
+                <option>None</option>
+            </select></td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Mini Chocolate/Soap Flower Bouquet</td>
+            <td>1 set</td>
+            <td>RM 210</td>
+            <td><select>
+                <option>Sufficient</option>
+                <option>Insufficient</option>
+                <option>None</option>
+            </select></td>
+        </tr>
+    </table>
+    
+
+<footer>
+ <div class="container2">
+    <p>@surprise mache</p>
+ </div>
+</footer>
+
+
+
+
+
+</body>
+</html>
