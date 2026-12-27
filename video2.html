@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device,initial-scale=1">
+    <title></title>
+
+
+<style>
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: forestgreen;
+        padding: 10px 40px;
+    }
+
+    .logo img {
+        width: 250px;
+        height: auto;
+    }
+
+    .nav-menu {
+        display: flex;
+        gap: 50px;
+        list-style: none;
+    }
+
+    .nav-menu {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+    }
+
+    .nav-menu a:hover{
+        color: dodgerblue;
+    }
+
+    .about-section {
+        display: flex;
+        align-item: center;
+        justify-content: space_between;
+        gap: 10px;
+        padding: 50px;
+    }
+
+    .text-section {
+        flex: 1;
+    }
+
+    .text-section {
+        color: green;
+        font-size: 16px;
+    }
+
+    .text-section h1 {
+        font-size: 42px;
+        line-height: 1.4;
+        color: #111111;
+    }
+
+    .image-section {
+        flex: 1;
+    }
+
+    .image-section img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 15px;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 20px;
+        margin-bottom: 40px;
+   }
+   @media (max-width: 600px) {
+    .image-section img {
+        grid-template-columns: 1fr;
+    }
+   }
+    }
+
+    hr {
+        border: none;
+        height: 3px;
+        background-color: darkgreen;
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .card {
+    background-color: #E0B0FF;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #7F00FF;
+    box-shadow: 0 2px 5px #00000020;
+    display: flex;
+    flex-direction: column;
+    align-item: center;
+    text-align: center;
+    padding: 15px;
+   }
+
+   .video-section {
+    width: 400px;
+    margin: 20px;
+    padding: 15px;
+    background-color: greenyellow;
+    text-align: center;
+    border-radius: 10px;
+   }
+
+   .video-container{
+    display: flex;
+    justify-context: center;
+    gap: 30px;
+    flex-wrap: wrap;
+   }
+
+   .video-section video {
+    width: 100%;
+   }
+
+   .video-section p {
+    font-size: 16px;
+    text-align: justify;
+    line-height: 1.6;
+   }
+
+   .audio-area {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+   }
+
+   h2 {
+    text-align: center;
+   }
+
+   .audio-section {
+    width: 400px;
+    padding: 20px;
+    margin: 20px;
+    background-color: forestgreen;
+    border-radius: 10px;
+    text-align: center;
+   }
+
+   .audio-section audio {
+    width: 100%;
+   }
+
+   .audio-section p {
+    font-size: 16px;
+    text-align: justify;
+   }
+   
+
+
+</style>
+
+</head>
+
+<body>
+    <body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQCCLnqQmzqW2fA1DOEso2P22aNnu64kOb-U52Oga1cw&s=10" alt="logo-taman">
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="">Home</a></li>
+            <li><a href="">About Us</a></li>
+            <li><a href="">Course</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+    </nav>
+
+<div class="video-container">
+
+<div class="video-section">
+    <video width="400" controls>
+    <source src="C:\Users\ADMIN\Downloads\Taman Negara Terbesar di Malaysia.mp4" alt="mp4">
+    Your browser does not support HTML video.
+    </video>
+
+    <h3>Taman Negara Terbesar di Malaysia</h3>
+
+    <p>This video introduces the audience with the Attraction offered at Taman Negara Pahang.</p>
+</div>
+
+<div class="video-section">
+    <video width="400" controls>
+    <source src="C:\Users\ADMIN\Downloads\Taman Negara Pahang - Pakej Murah, All Included_!.mp4" alt="mp4">
+    Your browser does not support HTML video.
+    </video>
+
+    <h3>Taman Negara Pahang - Pakej Murah, All Included</h3>
+
+    <p>This video introduces the audience with the Attraction offered at Taman Negara Pahang with affordable price and great accomodation.</p>
+</div>
+
+<div class="video-section">
+
+    <iframe width="400" height="200" src="https://www.youtube.com/embed/TWW2PNI3UIM" title="Taman Negara: Hutan Hujan Malaysia yang Lebih Tua dari Amazon" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    Your browser does not support HTML video.
+    </video>
+
+    <h3>Taman Negara: Hutan Hujan Malaysia yang Lebih Tua dari Amazon</h3>
+
+    <p>Di jantung Asia Tenggara, terdapat sebuah hutan yang telah bertahan selama lebih dari 130 juta tahun.</p>
+</div>
+</div>
+
+<hr>
+
+<h2>Pahang's Traditional Song</h2>
+
+<div class="audio-area">
+
+<div class="audio-section">
+    <h2>Menghilir Di Sungai Pahang</h2>
+    <audio controls>
+        <source src="C:\Users\ADMIN\Downloads\[2019] Menghilir di Sungai Pahang.mp3" type="audio/mpeg">
+
+        Your browser does not support HTML audio.
+    </audio>
+
+    <h3>Audio Description</h3>
+    <p>Roslan Madun
+Lagu Rakyat Pahang
+Lagu Kenegerian
+Pahang Darul Makmur</p>
+</div>
+
+<div class="audio-section">
+    <h2>Makwe Koi</h2>
+    <audio controls>
+        <source src="C:\Users\ADMIN\Downloads\Makwe Koi.mp3" type="audio/mpeg">
+
+        Your browser does not support HTML audio.
+    </audio>
+
+    <h3>Audio Description</h3>
+    <p>Lagu Anak Pahang</p>
+</div>
+
+
+</body>
+</html>
